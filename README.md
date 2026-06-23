@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ENPPI Fullstack (Django + Integrated Frontend)
 
 ## Run
@@ -13,3 +14,6 @@ docker-compose up --build
 
 open http://localhost:8000/
 ```
+=======
+# HR-AI-Assistant
+>>>>>>> 382d22ebd7841544a309ccdfd021c56ff109d371
