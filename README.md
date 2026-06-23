@@ -140,4 +140,3 @@ For questions or support, please contact the development team at [tmatm2540@gmai
 
 ---
 
-Note: This project is under active development. This documentation will be updated to reflect any significant changes or new features.
