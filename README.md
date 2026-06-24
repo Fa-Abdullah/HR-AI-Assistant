@@ -20,7 +20,7 @@ Framework: Django (Python)
 
 Language: Python 3.x
 
-Database: SQLite (db.sqlite3)
+Database: PostgreSQL
 
 Environment Variables: Managed with python-dotenv (.env file)
 
